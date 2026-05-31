@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Pet Salon Registration</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <a href = "#"> Pet Salon </a>
+            <a href = "#"> about us </a>
+            <a href = "#"> services </a> 
+            <a href = "#"> Registration </a>
+        </nav>
+
+        <div id ="form-section">
+            <h3> Register a new pet </h3>
+            <input type = "text" id ="inputName" placeholder="Pet name">
+            <input type = "number" id ="inputAge" placeholder="Age">
+            <input type = "text" id ="inputGender" placeholder="Gender">
+            <input type = "text" id ="inputServices" placeholder="Required service">
+            <input type = "text" id ="inputBreed" placeholder="Breed">
+            <button id = "register-btn" onclick="registerPet()"> Register </button>
+        </div>
+
+        <section>
+            <h2> Registered Pets </h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Gender</th>
+                        <th>Service</th>
+                        <th>Breed</th>
+                        <th>delete</th>
+                    </tr>
+                </thead>
+                <tbody id="pet-table-body">
+                </tbody>
+            </table>
+        </section>
+        <script src="registration.js"></script>
+    </body>
+</html>
